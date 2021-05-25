@@ -12,8 +12,8 @@ The fundamental data structures are unsigned integers, static and dynamic arrays
 	| 5      | 32             |
 	| 6      | 64             |
 	
-2. **Static Arrays**: The integer size prefix can be prefixed with a number enclosed in square brackets to declare a static array of that length. You can prefix this similarly many times to create multidimensional arrays.
-     ![](doc_images/array_declaration.png)
+2. **Static Arrays**: The integer size prefix can be prefixed with a number enclosed in square brackets to declare a static array of that length. You can prefix this similarly many times to create multidimensional arrays.\
+![](https://raw.githubusercontent.com/cubed-guy/ice/master/doc_images/array_declaration.png)\
 *an array of 56 16-bit integers called `this`*
 
 3. **Dynamic arrays**: Using a digit `0-6` instead of the enclosed number makes it a dynamic array. The digit refers to the size of the integer used to store the length of the array (similar to the number of bits used for an integer using the integer size prefix)
