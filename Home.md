@@ -1,4 +1,4 @@
-Welcome to the Ice wiki!
+**Welcome to the Ice wiki!**
 
 Ice is a compiled language with pythonic code blocks and some unique features.
 
@@ -8,6 +8,13 @@ We have [labels](../Functions-and-Labels#labels), which are groups of methods. L
 
 I've also borrowed the data definition methods (aka `__dunder__` methods) and the indentation from Python because that's what makes Python great (and that I am primarily a Python programmer).
 
-Check out the other wiki pages to learn more!
+***
+
+Check out the other wiki pages to learn more:
+- [[Assignment Syntax]]
+- [[Data Types]]
+- [[Functions and Labels]]
+
+***
 
 Refer [the test file](Examples/Test%20file.ice) for syntax examples.
