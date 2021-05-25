@@ -1,10 +1,12 @@
-Here is the place-holder syntax for the different types of assignments (remember that varrs are pointers):
+### Assignments
 
-```sql
-varL = varR          -- `varL` gets data of `varR`
-varL = pointerR      -- `varL` gets data pointed by `pointerR`
-pointerL = varR      -- `pointerL` points to `varR`
-pointerL = pointerR  -- `pointerL` points to data pointed by `pointerR`
-pointerL := pointerR -- `pointerL` points to data pointed by `pointerR` and is its new owner if `pointerR` was
-pointerL -> pointerR -- data pointed by `pointerR` gets data pointed by `pointerL`
+Here is the place-holder syntax for the different types of assignments:
+
+```python
+varL = varR          # `varL` gets the data of `varR`
+varL = pointerR      # `varL` gets the data `pointerR` points to
+pointerL = varR      # `pointerL` points to `varR`
+pointerL = pointerR  # `pointerL` points to the data `pointerR` points to
+pointerL := pointerR # `pointerL` points to the data `pointerR` points to and ownership is transferred
+pointerL -> pointerR # data pointed by `pointerR` gets data pointed by `pointerL`
 ```
