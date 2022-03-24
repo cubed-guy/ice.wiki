@@ -1,20 +1,40 @@
 **Welcome to the Ice wiki!**
 
-Ice is a compiled language with pythonic code blocks and some unique features.
+The main feature of ice is assigning the type to a variable anywhere in a program any number of times. Since they affect only the appearance and behaviour of the variable and not the data itself, we call them _labels_.
 
-The language almost has a one-to-one relation with assembly code. This gives maximum performance while keeping it easy to code in.
+```Perl
+@str msg = 'Hello, World!' # @str is a label of size 64 bits since it's a 64-bit pointer.
+print(msg) # -> Hello, World!
 
-We have [labels](../Functions-and-Labels#labels), which are groups of methods. Labels are assigned to variables during compile-time for specified chunks of code. The methods of the specified label can be called using the variable within this chunk of code. This makes them like classes but without the overhead of constructors, destructors and other class stuff. (probably because I've only used python's simple class system)
+@bytes msg # We change the type of the variable here. Now it acts as a pointer to an array.
+print(msg) # -> [72, 101, 108, 108, 111, 44, 32, 87, 111, 114, 108, 100, 33]
+```
 
-I've also borrowed the data definition methods (aka `__dunder__` methods) and the indentation from Python because that's what makes Python great (and that I am primarily a Python programmer).
+There are default labels that all labels derive from. They have 
 
-***
+Labels are defined like a python class using a group of methods.
 
-Check out the other wiki pages to learn more:
-- [[Assignment Syntax]]
-- [[Data Types]]
-- [[Functions and Labels]]
+```Perl
+# A lot of the syntax is subject to change
+@bytes(*3): # zero ended array
+    6__len__(self):
+        6out = 0
+        while *self: self += 1; out += 1
+        return out
+    @str __str__(self):
+        63out
+        6n = len(self)*5 + 2
+        [n]out
+        out[0] = '[' # haven't decided if string literals return the value or a pointer
+        *3curr = out.ptr
+        while *self:
+            @str number = str(*self) + ', ' # labels may have a separate namespace from functions and variables
+            memcpy(curr, number, len(number))
+            curr += len(number)
+            self += 1
+        curr -= 2
+        memcpy(curr, [']', 0], 2)
+        return out.ptr
+```
 
-***
-
-Refer [the test file](Examples/Test%20file.ice) for syntax examples.
+I've also borrowed the data definition methods (aka `__dunder__` methods) and the indentation from Python because that's what makes Python great (plus, I am primarily a Python programmer).
