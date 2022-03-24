@@ -32,7 +32,8 @@ Labels are defined like a python class using a group of methods.
             memcpy(curr, number, len(number))
             curr += len(number)
             self += 1
-        curr -= 2
+        if n == 2: curr += 1
+        else: curr -= 2
         memcpy(curr, [']', 0], 2)
         return out.ptr
 ```
